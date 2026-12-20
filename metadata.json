@@ -1,0 +1,6 @@
+{
+  "name": "أطلس 3D — استوديو التجارب ثلاثية الأبعاد",
+  "description": "موقع تفاعلي ثلاثي الأبعاد بحركات سينمائية مع مجسمات حية ومعرض أعمال وربط مباشر مع واتساب وإنستغرام وفيسبوك.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
